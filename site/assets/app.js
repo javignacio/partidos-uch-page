@@ -519,13 +519,14 @@ function plotStackedResults(id, rows, categoryKey, title) {
 }
 
 function plotStadiumMap(id, rows, title = "Mapa de estadios visitados") {
-  const points = rows.filter(r => Number.isFinite(Number(r.latitude)) && Number.isFinite(Number(r.longitude)));
+  const points = rows.filter(r => r.latitude != null && r.longitude != null
+    && Number.isFinite(Number(r.latitude)) && Number.isFinite(Number(r.longitude)));
   if (!points.length) {
     $("#" + id).innerHTML = `<div class="empty-state"><strong>No hay coordenadas disponibles.</strong></div>`;
     return;
   }
   Plotly.newPlot(id, [{
-    type: "scattermapbox",
+    type: "scattermap",
     mode: "markers",
     lat: points.map(r => r.latitude),
     lon: points.map(r => r.longitude),
@@ -535,8 +536,8 @@ function plotStadiumMap(id, rows, title = "Mapa de estadios visitados") {
     hovertemplate: "<b>%{text}</b><br>Partidos: %{customdata[0]}<br>G-E-P: %{customdata[1]}<br>%{customdata[2]} · %{customdata[3]}<extra></extra>"
   }], baseLayout(title, {
     height: 510,
-    mapbox: {
-      style: "carto-positron",
+    map: {
+      style: "open-street-map",
       center: {
         lat: points.reduce((s, r) => s + Number(r.latitude), 0) / points.length,
         lon: points.reduce((s, r) => s + Number(r.longitude), 0) / points.length
