@@ -3,7 +3,7 @@
   "title": "Partidos UCH",
   "description": "Archivo de partidos de Universidad de Chile vistos en el estadio.",
   "url": "./",
-  "updated": "2026-11-09T09:20:27-03:00",
+  "updated": "2026-12-10T09:04:38-03:00",
   "metrics": [
     {
       "label": "Partidos UCH",
@@ -20,8 +20,8 @@
   ],
   "raw": {
     "uch_matches": 185,
-    "other_matches": 72,
-    "all_matches": 257,
+    "other_matches": 73,
+    "all_matches": 258,
     "goals_uch": 307,
     "goals_against": 193,
     "goal_records": 307,
@@ -34,6 +34,6 @@
     "coaches": 24,
     "years": 19,
     "date_min": "2006-11-14",
-    "date_max": "2026-11-07"
+    "date_max": "2026-11-29"
   }
 }

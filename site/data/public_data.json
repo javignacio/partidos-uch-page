@@ -1,14 +1,14 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-09T09:20:27-03:00",
+  "generated_at": "2026-12-10T09:04:38-03:00",
   "team": {
     "id": 1,
     "name": "UNIVERSIDAD DE CHILE"
   },
   "stats": {
     "uch_matches": 185,
-    "other_matches": 72,
-    "all_matches": 257,
+    "other_matches": 73,
+    "all_matches": 258,
     "goals_uch": 307,
     "goals_against": 193,
     "goal_records": 307,
@@ -21,7 +21,7 @@
     "coaches": 24,
     "years": 19,
     "date_min": "2006-11-14",
-    "date_max": "2026-11-07"
+    "date_max": "2026-11-29"
   },
   "filters": {
     "years": [
@@ -12235,6 +12235,30 @@
       "penalty_shootout": null,
       "honors": [],
       "result": "Visita gana"
+    },
+    {
+      "id": 258,
+      "date": "2026-11-29",
+      "year": 2026,
+      "home": "EVERTON",
+      "away": "OHIGGINS",
+      "home_score": 2,
+      "away_score": 2,
+      "score": "2-2",
+      "competition": "CAMPEONATO NACIONAL",
+      "competition_type": null,
+      "stadium": "Estadio Sausalito",
+      "stadium_alias": "Sausalito",
+      "stadium_city": "Vina del Mar",
+      "stadium_country": "Chile",
+      "latitude": -33.0146,
+      "longitude": -71.5353,
+      "status": "played",
+      "attendance": null,
+      "neutral": false,
+      "penalty_shootout": null,
+      "honors": [],
+      "result": "Empate"
     }
   ]
 }
