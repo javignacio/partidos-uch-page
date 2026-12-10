@@ -518,11 +518,36 @@ function plotStackedResults(id, rows, categoryKey, title) {
   Plotly.newPlot(id, traces, baseLayout(title, { barmode: "stack", yaxis: { gridcolor: "rgba(15,23,42,.09)" } }), plotConfig);
 }
 
+function stadiumMapView(points, width, height) {
+  const latitudes = points.map(({ latitude }) => {
+    const radians = Math.max(-85.05, Math.min(85.05, Number(latitude))) * Math.PI / 180;
+    return Math.asinh(Math.tan(radians));
+  });
+  const longitudes = points.map(({ longitude }) => Number(longitude));
+  const south = Math.min(...latitudes);
+  const north = Math.max(...latitudes);
+  const west = Math.min(...longitudes);
+  const east = Math.max(...longitudes);
+  const scale = Math.max(
+    2 ** -3.5,
+    (north - south) * 512 / (2 * Math.PI * height),
+    (east - west) * 512 / (360 * width)
+  );
+  return {
+    center: {
+      lat: Math.atan(Math.sinh((south + north) / 2)) * 180 / Math.PI,
+      lon: (west + east) / 2
+    },
+    zoom: Math.max(0, -Math.log2(scale))
+  };
+}
+
 function plotStadiumMap(id, rows, title = "Mapa de estadios visitados") {
+  const chart = document.getElementById(id);
   const points = rows.filter(r => r.latitude != null && r.longitude != null
     && Number.isFinite(Number(r.latitude)) && Number.isFinite(Number(r.longitude)));
   if (!points.length) {
-    $("#" + id).innerHTML = `<div class="empty-state"><strong>No hay coordenadas disponibles.</strong></div>`;
+    chart.innerHTML = `<div class="empty-state"><strong>No hay coordenadas disponibles.</strong></div>`;
     return;
   }
   Plotly.newPlot(id, [{
@@ -538,11 +563,7 @@ function plotStadiumMap(id, rows, title = "Mapa de estadios visitados") {
     height: 510,
     map: {
       style: "open-street-map",
-      center: {
-        lat: points.reduce((s, r) => s + Number(r.latitude), 0) / points.length,
-        lon: points.reduce((s, r) => s + Number(r.longitude), 0) / points.length
-      },
-      zoom: 3.5
+      ...stadiumMapView(points, Math.max(120, chart.clientWidth - 56), 404)
     },
     margin: { l: 0, r: 0, t: 50, b: 0 }
   }), { ...plotConfig, scrollZoom: true });
