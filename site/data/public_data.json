@@ -1,27 +1,27 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10T09:22:39-03:00",
+  "generated_at": "2026-12-12T19:03:05-03:00",
   "team": {
     "id": 1,
     "name": "UNIVERSIDAD DE CHILE"
   },
   "stats": {
-    "uch_matches": 185,
+    "uch_matches": 186,
     "other_matches": 73,
-    "all_matches": 258,
-    "goals_uch": 307,
+    "all_matches": 259,
+    "goals_uch": 310,
     "goals_against": 193,
-    "goal_records": 307,
-    "wins": 91,
+    "goal_records": 310,
+    "wins": 92,
     "draws": 51,
     "losses": 41,
-    "performance": 59.0,
-    "stadiums": 17,
+    "performance": 59.2,
+    "stadiums": 18,
     "rivals": 47,
     "coaches": 24,
     "years": 19,
     "date_min": "2006-11-14",
-    "date_max": "2026-11-29"
+    "date_max": "2026-12-10"
   },
   "filters": {
     "years": [
@@ -106,6 +106,7 @@
       "ÑUBLENSE"
     ],
     "stadiums": [
+      "ESTADIO CODELCO EL TENIENTE",
       "Estadio Bicentenario Municipal de La Florida",
       "Estadio Elias Figueroa Brander",
       "Estadio Francisco Sanchez Rumoroso",
@@ -10500,6 +10501,74 @@
           "player": "J. LUCERO",
           "minute": null,
           "order": 1,
+          "type": "regular",
+          "own_goal": false,
+          "penalty": false
+        }
+      ]
+    },
+    {
+      "id": 259,
+      "date": "2026-12-10",
+      "year": 2026,
+      "home": "UNIVERSIDAD DE CHILE",
+      "away": "COQUIMBO",
+      "home_score": 3,
+      "away_score": 0,
+      "score": "3-0",
+      "competition": "COPA CHILE",
+      "competition_type": null,
+      "stadium": "ESTADIO CODELCO EL TENIENTE",
+      "stadium_alias": "ESTADIO CODELCO EL TENIENTE",
+      "stadium_city": null,
+      "stadium_country": "Chile",
+      "latitude": null,
+      "longitude": null,
+      "status": "played",
+      "attendance": null,
+      "neutral": false,
+      "penalty_shootout": null,
+      "honors": [],
+      "rival": "COQUIMBO",
+      "condition": "Local",
+      "goals_uch": 3,
+      "goals_rival": 0,
+      "goal_difference": 3,
+      "points": 3,
+      "result": "Triunfo",
+      "coach": {
+        "display": "Fernando Gago",
+        "official": "Fernando Gago",
+        "touchline": "Fernando Gago",
+        "suspended": false
+      },
+      "goals": [
+        {
+          "id": 308,
+          "match_id": 259,
+          "player": "E. VARGAS",
+          "minute": null,
+          "order": 1,
+          "type": "regular",
+          "own_goal": false,
+          "penalty": false
+        },
+        {
+          "id": 309,
+          "match_id": 259,
+          "player": "I. LICHNOVSKY",
+          "minute": null,
+          "order": 2,
+          "type": "regular",
+          "own_goal": false,
+          "penalty": false
+        },
+        {
+          "id": 310,
+          "match_id": 259,
+          "player": "M. GUERRERO",
+          "minute": null,
+          "order": 3,
           "type": "regular",
           "own_goal": false,
           "penalty": false
