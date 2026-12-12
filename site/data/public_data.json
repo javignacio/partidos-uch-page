@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-12T19:03:05-03:00",
+  "generated_at": "2026-12-12T19:05:20-03:00",
   "team": {
     "id": 1,
     "name": "UNIVERSIDAD DE CHILE"
@@ -106,8 +106,8 @@
       "ÑUBLENSE"
     ],
     "stadiums": [
-      "ESTADIO CODELCO EL TENIENTE",
       "Estadio Bicentenario Municipal de La Florida",
+      "Estadio Codelco El Teniente",
       "Estadio Elias Figueroa Brander",
       "Estadio Francisco Sanchez Rumoroso",
       "Estadio General Pablo Rojas",
@@ -10518,12 +10518,12 @@
       "score": "3-0",
       "competition": "COPA CHILE",
       "competition_type": null,
-      "stadium": "ESTADIO CODELCO EL TENIENTE",
-      "stadium_alias": "ESTADIO CODELCO EL TENIENTE",
-      "stadium_city": null,
+      "stadium": "Estadio Codelco El Teniente",
+      "stadium_alias": "El Teniente",
+      "stadium_city": "Rancagua",
       "stadium_country": "Chile",
-      "latitude": null,
-      "longitude": null,
+      "latitude": -34.177805,
+      "longitude": -70.737552,
       "status": "played",
       "attendance": null,
       "neutral": false,
